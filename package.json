@@ -1,0 +1,44 @@
+{
+  "name": "agent-profile-switcher",
+  "version": "0.1.0",
+  "description": "Switch Claude Code, Codex and Gemini CLI API providers from the terminal, per shell or globally, with minimal verified edits.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "aps": "dist/aps.mjs",
+    "agent-profile-switcher": "dist/aps.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "smol-toml": ">=1.9.1 <2"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "claude-code",
+    "codex-cli",
+    "gemini-cli",
+    "api-provider",
+    "profiles",
+    "switch"
+  ]
+}
